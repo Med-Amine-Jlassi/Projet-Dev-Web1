@@ -1,0 +1,43 @@
+/* ===== style.css : styles personnalisés (ajoutés à Bootstrap) ===== */
+
+/* Importer la police "Inter" depuis Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+
+/* ---------- Police de tout le site ---------- */
+body {
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+
+/* ---------- Bannière de la page d'accueil ---------- */
+/* Fond blanc avec trois taches de couleur douce (vert, jaune, rose) */
+.banniere {
+  background:
+    radial-gradient(60% 100% at 0% 15%, #eef6c4, transparent 70%),
+    radial-gradient(50% 90% at 100% 0%, #fdeab9, transparent 70%),
+    radial-gradient(40% 70% at 72% 100%, #fcd5de, transparent 70%),
+    #fff;
+}
+
+
+/* ---------- Images des cartes de livres ---------- */
+/* Même hauteur pour toutes les images, recadrées sans déformation */
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+
+/* ---------- Menu ---------- */
+/* Le lien de la page actuelle est écrit en gras */
+.navbar-nav .active {
+  font-weight: 600;
+}
+
+
+/* ---------- Pied de page ---------- */
+/* Petite ligne grise qui sépare le pied de page du contenu */
+footer {
+  border-top: 1px solid #dee2e6;
+}

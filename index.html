@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <!-- Encodage UTF-8 : pour bien afficher les accents -->
+  <meta charset="UTF-8">
+
+  <!-- Adapte la page à la largeur des téléphones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="description" content="Découvrez OpenBook, votre bibliothèque en ligne.">
+  <title>Accueil - OpenBook</title>
+
+  <!-- Bootstrap (framework CSS) chargé depuis Internet -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Nos styles personnalisés -->
+  <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Le menu est ajouté ici par commun.js -->
+  <div id="zone-menu"></div>
+
+
+  <!-- ========== Bannière de bienvenue ========== -->
+  <header class="banniere text-center py-5">
+    <div class="container py-md-4">
+      <p class="text-secondary mb-1">Bibliothèque en ligne</p>
+      <h1 class="display-5 fw-bold">Votre bibliothèque,<br>partout avec vous</h1>
+      <p class="text-secondary">Parcourez les ouvrages, consultez les fiches et réservez votre emprunt.</p>
+
+      <a href="catalogue.html" class="btn btn-dark me-1">Parcourir le catalogue</a>
+      <a href="inscription.html" class="btn btn-outline-dark">Créer un compte</a>
+    </div>
+  </header>
+
+
+  <main class="container py-5">
+
+    <!-- ========== Présentation ========== -->
+    <section class="row align-items-center g-4 mb-5">
+      <div class="col-md-6">
+        <h2 class="h3 fw-bold">Qui sommes-nous ?</h2>
+        <p class="text-secondary">OpenBook est une bibliothèque en ligne : roman, science, histoire, informatique et poésie. Après inscription, chaque lecteur peut rechercher un ouvrage, consulter sa fiche et réserver un emprunt de 7 à 21 jours.</p>
+      </div>
+      <div class="col-md-6">
+        <img class="img-fluid rounded" src="https://picsum.photos/seed/openbookabout/800/450" alt="Bibliothèque OpenBook">
+      </div>
+    </section>
+
+
+    <!-- ========== Nos services (3 blocs) ========== -->
+    <section class="mb-5">
+      <h2 class="h3 fw-bold mb-3">Nos services</h2>
+
+      <div class="row g-3">
+
+        <div class="col-md-4">
+          <div class="p-4 bg-light rounded h-100">
+            <div class="fs-2">🔍</div>
+            <h3 class="h5">Recherche par catégorie</h3>
+            <p class="text-secondary mb-0">Par titre, auteur ou catégorie.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="p-4 bg-light rounded h-100">
+            <div class="fs-2">📅</div>
+            <h3 class="h5">Réservation d'emprunt</h3>
+            <p class="text-secondary mb-0">Réservez et suivez vos emprunts.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="p-4 bg-light rounded h-100">
+            <div class="fs-2">⬇️</div>
+            <h3 class="h5">Guides à télécharger</h3>
+            <p class="text-secondary mb-0">Catalogue et guide en PDF.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ========== À la une ========== -->
+    <section class="mb-5">
+      <h2 class="h3 fw-bold mb-3">À la une</h2>
+
+      <!-- Les 3 cartes de livres sont ajoutées ici par index.js -->
+      <div class="row row-cols-1 row-cols-md-3 g-4" id="livres-une"></div>
+    </section>
+
+
+    <!-- ========== Vidéo ========== -->
+    <section class="mb-5">
+      <h2 class="h3 fw-bold mb-3">Découvrez OpenBook en vidéo</h2>
+
+      <!-- "controls" affiche les boutons lecture / pause / volume -->
+      <video class="w-100 rounded" controls poster="https://picsum.photos/seed/openbookvideo/1280/720">
+        <!-- Vidéo du projet -->
+        <source src="assets/demo.mp4" type="video/mp4">
+        <!-- Vidéo de secours si la première n'est pas trouvée -->
+        <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+      </video>
+    </section>
+
+
+    <!-- ========== Documents à télécharger ========== -->
+    <section>
+      <h2 class="h3 fw-bold mb-3">Documents à télécharger</h2>
+
+      <!-- L'attribut "download" télécharge le fichier au lieu de l'ouvrir -->
+      <div class="list-group">
+        <a class="list-group-item list-group-item-action" href="assets/catalogue.pdf" download>📄 Catalogue OpenBook (PDF)</a>
+        <a class="list-group-item list-group-item-action" href="assets/guide-utilisation.pdf" download>📄 Guide d'utilisation (PDF)</a>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- Le pied de page est ajouté ici par commun.js -->
+  <div id="zone-pied"></div>
+
+
+  <!-- Scripts : l'ordre est important (Bootstrap, puis commun.js, puis le script de la page) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="commun.js"></script>
+  <script src="index.js"></script>
+
+</body>
+</html>
